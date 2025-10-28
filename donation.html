@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEAid | Donation Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">🌊 SEAid</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="navigation.html">Navigation</a>
+      <a href="donation.html" class="active">Donations</a>
+      <a href="volunteer.html">Volunteers</a>
+    </nav>
+  </header>
+
+  <!-- ===== DONATION BOARD ===== -->
+  <main class="donation-container">
+    <h1>Donation Board</h1>
+    <p class="intro-text">
+      Choose a donation category below to support affected communities.  
+      Every contribution helps rebuild lives and strengthen resilience.
+    </p>
+
+    <!-- Donation Categories -->
+    <section class="donation-categories">
+
+      <div class="donation-card">
+        <h2>🍞 Food & Clothes</h2>
+        <p>Provide meals, drinking water, and warm clothes for displaced families.</p>
+        <ul>
+          <li><strong>Red Cross SEA</strong> – Accepting food packs and clothing (Physical + Online)</li>
+          <li><strong>Hope Foundation</strong> – Community pantry support</li>
+        </ul>
+        <button>Donate Now</button>
+      </div>
+
+      <div class="donation-card">
+        <h2>💊 Medication</h2>
+        <p>Support emergency medical supplies and first aid kits for disaster zones.</p>
+        <ul>
+          <li><strong>MedAid Network</strong> – Medical kits for remote areas</li>
+          <li><strong>Health4All</strong> – Donation for essential medicines</li>
+        </ul>
+        <button>Donate Now</button>
+      </div>
+
+      <div class="donation-card">
+        <h2>🏠 Shelter</h2>
+        <p>Help rebuild homes and temporary shelters for victims of floods and storms.</p>
+        <ul>
+          <li><strong>SafeHaven Project</strong> – Shelter construction materials</li>
+          <li><strong>ReliefAsia</strong> – Temporary housing support</li>
+        </ul>
+        <button>Donate Now</button>
+      </div>
+
+      <div class="donation-card">
+        <h2>💵 Monetary Support</h2>
+        <p>Financial donations help fund long-term recovery and logistics.</p>
+        <ul>
+          <li><strong>SEA Recovery Fund</strong> – Transparent donation tracking</li>
+          <li><strong>DisasterHelp Org</strong> – Emergency relief fund</li>
+        </ul>
+        <button>Donate Now</button>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 SEAid Project | Built for SEAbling Challenge</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

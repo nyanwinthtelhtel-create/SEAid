@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEAid | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">🌊 SEAid</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="navigation.html">Navigation</a>
+      <a href="donation.html">Donations</a>
+      <a href="volunteer.html">Volunteers</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Together for Safer Communities</h1>
+      <p>
+        SEAid connects local communities, donors, and volunteers to respond faster and smarter 
+        to natural disasters across Southeast Asia.
+      </p>
+      <a href="navigation.html" class="cta-btn">Explore Now</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about">
+    <h2>About the Project</h2>
+    <p>
+      SEAid provides real-time disaster updates, safe navigation maps, donation opportunities, 
+      and volunteer programs to build community resilience. Our mission is to save lives and support 
+      those affected by disasters through collaboration and data-driven action.
+    </p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2025 SEAid Project | Built for SEAbling Challenge</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

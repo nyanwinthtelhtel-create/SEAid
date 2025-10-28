@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEAid | Navigation Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">🌊 SEAid</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="navigation.html" class="active">Navigation</a>
+      <a href="donation.html">Donations</a>
+      <a href="volunteer.html">Volunteers</a>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="navigation-container">
+    <!-- MAP SECTION -->
+    <section class="map-section">
+      <h2>Disaster Risk Map</h2>
+      <!-- Placeholder Map -->
+      <iframe 
+        src="https://www.openstreetmap.org/export/embed.html?bbox=100.35%2C13.6%2C100.75%2C13.9&layer=mapnik" 
+        class="map"
+        allowfullscreen>
+      </iframe>
+
+      <!-- Hazard Legend -->
+      <div class="legend">
+        <h3>Hazard Levels</h3>
+        <ul>
+          <li><span class="circle low"></span> Low Risk</li>
+          <li><span class="circle moderate"></span> Moderate Risk</li>
+          <li><span class="circle high"></span> High Risk</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>Nearby Facilities</h3>
+      <ul>
+        <li>🏥 Community Hospital - 1.2 km</li>
+        <li>🏫 Evacuation Center - 0.8 km</li>
+        <li>🚒 Fire Station - 1.5 km</li>
+        <li>🚓 Police Station - 2.0 km</li>
+      </ul>
+
+      <h3>Community Forum</h3>
+      <div class="forum">
+        <div class="post">
+          <h4>@Maya_TownResident</h4>
+          <p>Flood water is rising near River Street. Please avoid this route!</p>
+        </div>
+        <div class="post">
+          <h4>@ReliefTeam_01</h4>
+          <p>Rescue boats are being deployed to the north area. Volunteers needed!</p>
+        </div>
+        <div class="post">
+          <h4>@LocalVolunteer</h4>
+          <p>We’re distributing food packs at the main shelter from 3 PM.</p>
+        </div>
+      </div>
+
+      <form class="forum-input">
+        <input type="text" placeholder="Share an update..." required>
+        <button type="submit">Post</button>
+      </form>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 SEAid Project | Built for SEAbling Challenge</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
